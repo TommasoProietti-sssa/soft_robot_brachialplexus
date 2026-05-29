@@ -62,7 +62,7 @@ Full variable list in `VAR_NAMES` constant.
 
 ---
 
-## 6  File outputs
+## 4  File outputs
 
 | File                           | When                  | Contents                                     |
 | ------------------------------ | --------------------- | -------------------------------------------- |
